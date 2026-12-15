@@ -1,5 +1,5 @@
 // Lili kalandja – offline gyorsítótár. Ha frissíted a játékot, írd át a verziószámot (v1 -> v2).
-const CACHE = 'lili-v3';
+const CACHE = 'lili-v7';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './fonts/baloo-2-latin-wght-normal.woff2', './fonts/baloo-2-latin-ext-wght-normal.woff2',
